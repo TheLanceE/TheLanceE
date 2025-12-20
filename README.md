@@ -75,8 +75,6 @@ See `README_LEAGUE_CONTROLLER.md` for calibration and axis/button mapping.
 
 ## Demo
 
-Below is a single animated preview for the workspace. To update the preview, replace `Abstract-Time-Crystal-Concept.gif` in the repo root with a new GIF and push.
-
 <p align="center">
   <img src="./Abstract-Time-Crystal-Concept.gif" alt="workspace-demo" width="720" />
 </p>
