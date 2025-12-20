@@ -73,8 +73,6 @@ python league_controller.py
 
 See `README_LEAGUE_CONTROLLER.md` for calibration and axis/button mapping.
 
-## Demo
-
 <p align="center">
   <img src="./Abstract-Time-Crystal-Concept.gif" alt="workspace-demo" width="720" />
 </p>
